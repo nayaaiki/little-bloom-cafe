@@ -70,7 +70,7 @@ export default async function Home() {
       <header className="hero">
         <p className="eyebrow">COFFEE · PASTRY · CAKE</p>
         <h1>{SHOP}</h1>
-        <p className="sub">Secangkir kopi hangat, pastry renyah, dan cake lembut dalam suasana yang manis.</p>
+        <p className="sub">Secangkir kopi hangat, pastry renyah, dan cake lembut dalam suasana yang manis dan nyaman.</p>
       </header>
 
       {error && <p className="warn">{error}</p>}
